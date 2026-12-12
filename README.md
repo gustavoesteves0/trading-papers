@@ -10,6 +10,8 @@ Pipeline semanal que busca papers acadêmicos, transforma cada um em uma ideia d
 
 ## Ranking
 
-| # | Paper | Tipo | Mercado | Score | Veredito | Backtest |
-|---|---|---|---|---|---|---|
-| | *(vazio até a primeira rodada)* | | | | | |
+| # | Paper | Tipo | Mercado | Sharpe original | Sharpe c/ desconto | Score | Veredito | Backtest |
+|---|---|---|---|---|---|---|---|---|
+| | *(vazio até a primeira rodada)* | | | | | | | |
+
+O Sharpe original é o reportado no paper. O Sharpe com desconto aplica o haircut definido em `RUBRIC.md` e eventuais custos Brasil; é ele que entra no score.

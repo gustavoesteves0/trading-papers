@@ -10,6 +10,10 @@ Cada paper recebe notas de 0 a 5 em cada critério. Score final = soma ponderada
 | Robustez | 15 | Out-of-sample, vários mercados/períodos, poucos parâmetros, resultado sobrevive a custos |
 | Custos e capacidade | 15 | Turnover, spread e aluguel no Brasil, capacidade em small caps, short disponível |
 
+## Haircut
+- Padrão: 50% sobre o Sharpe reportado. Fica num lugar só para ser recalibrado depois.
+- Toda ficha registra o Sharpe original, o haircut aplicado e qualquer ajuste extra (ex.: custos Brasil) separadamente, para dar para medir quanto do desconto veio de cada parte.
+
 ## Classificação por tipo
 - **Direcional**: aposta em retorno absoluto (momentum de índice, timing)
 - **Carrego**: ganha prêmio esperado ao longo do tempo (dividend yield, value, low vol, prêmio de risco)

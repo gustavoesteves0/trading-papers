@@ -20,9 +20,13 @@ O sinal, o universo, o horizonte e o rebalanceamento, em 3 a 5 linhas.
 - O que **não** é replicável:
 
 ## Lucratividade
-- Sharpe/retorno reportado:
+- Sharpe original (como reportado no paper):
+- Retorno anualizado original:
 - Período e out-of-sample:
-- Estimativa após haircut de 50% e custos Brasil:
+- Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
+- Sharpe após haircut:
+- Ajuste extra por custos Brasil (se houver) e motivo:
+- Sharpe final usado no score:
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
