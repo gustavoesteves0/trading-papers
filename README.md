@@ -1,4 +1,4 @@
-# paper-alpha
+# trading-papers
 
 Pipeline semanal que busca papers acadêmicos, transforma cada um em uma ideia de trade sistemático e ranqueia, com foco em **equities Brasil**.
 
