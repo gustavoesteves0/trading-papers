@@ -1,1 +1,192 @@
-{"seen": []}
+{
+ "seen": [
+  {
+   "id": "arXiv:2611.06919",
+   "titulo": "Return Decomposition of Hybrid Strategies in the Brazilian Market",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "doi:10.12660/rbfin.v24n1.2026.98265",
+   "titulo": "Lottery-type stocks in Brazil",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "ssrn:6005614",
+   "titulo": "A Unified Framework for Anomalies Based on Daily Returns",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "números de fonte secundária (CXO); confirmar no PDF"
+  },
+  {
+   "id": "ssrn:6584161",
+   "titulo": "Factor Investing in Emerging Markets: market-neutral alpha",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "ssrn:6630998",
+   "titulo": "Short-Term Reversal Persists Globally - If Properly Measured",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "ssrn:7636019",
+   "titulo": "From Breakouts and Momentum to Short-Term Reversal (US mid caps)",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "arXiv:2603.14288",
+   "titulo": "Beyond Prompting: Autonomous Factor Investing via Agentic AI",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "arXiv:2606.29290",
+   "titulo": "Supply Chain Propagation of Textual Signals",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "arXiv:2606.30583",
+   "titulo": "The Cross-Section of Stock Returns and AI Exposure",
+   "status": "ficha",
+   "rodada": "2026-12-12"
+  },
+  {
+   "id": "arXiv:2607.06502",
+   "titulo": "What Useful Alphas? (Chen, Welch)",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "meta-estudo, sem estratégia única; útil para calibrar haircut"
+  },
+  {
+   "id": "arXiv:2608.20020",
+   "titulo": "The Reconfiguration Premium",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "atribuição do VRP, autor diz que não há estratégia negociável"
+  },
+  {
+   "id": "arXiv:2608.26115",
+   "titulo": "Option-Implied Signals and Crash Risk",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "só previsibilidade/R2, sem carteira"
+  },
+  {
+   "id": "arXiv:2601.16995",
+   "titulo": "Decomposition of Brazil's 5-year DI Futures in Basis Points",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "decomposição por regressão, sem estratégia"
+  },
+  {
+   "id": "ssrn:7252038",
+   "titulo": "The Variance Risk Premium: Model-Free Measurement",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "sem Sharpe/retorno de estratégia no resumo"
+  },
+  {
+   "id": "ssrn:6425598",
+   "titulo": "Momentum and Reversal on the Short-Term Horizon: Commodity Markets",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "commodities, sem números no resumo"
+  },
+  {
+   "id": "ssrn:7399938",
+   "titulo": "Local Factors and Return Chasing in Emerging Equity Markets",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "estudo de fluxos, sem estratégia"
+  },
+  {
+   "id": "doi:10.61351/mf.v3i2.237",
+   "titulo": "Human capital in asset pricing: Brazilian stock market",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "abr/2025, fora da janela; sem estratégia"
+  },
+  {
+   "id": "ssrn:7524338",
+   "titulo": "The Capacity of Equity Anomalies",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "estudo de capacidade, sem estratégia própria"
+  },
+  {
+   "id": "ssrn:7456759",
+   "titulo": "Does Investor Attention Precede Adverse Outcomes? Brazilian Stock Market",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "página SSRN inacessível; retentar"
+  },
+  {
+   "id": "ssrn:7466186",
+   "titulo": "Factor Momentum and the Momentum Factor: Evidence from Emerging Markets",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "página SSRN inacessível; retentar"
+  },
+  {
+   "id": "ssrn:6314509",
+   "titulo": "Declining Relevance of Seasonal Return Patterns in Emerging Equity Markets",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "página SSRN inacessível; retentar"
+  },
+  {
+   "id": "ssrn:7523679",
+   "titulo": "Asymmetric Reversals (NBER w35840)",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "só resumo sem números; retentar PDF"
+  },
+  {
+   "id": "ssrn:7176418",
+   "titulo": "Time-Series Momentum across the Capital Structure",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "só resumo sem números"
+  },
+  {
+   "id": "ssrn:7104118",
+   "titulo": "Equity Return Anomalies in the Machine Age",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "página SSRN inacessível"
+  },
+  {
+   "id": "ssrn:7689878",
+   "titulo": "Twin Anomalies: Idiosyncratic Volatility and Short-term Idiosyncratic Momentum",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "página SSRN inacessível"
+  },
+  {
+   "id": "ssrn:7228620",
+   "titulo": "Factor Neutralization and Risk-Budgeted Scaling",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "página SSRN inacessível"
+  },
+  {
+   "id": "arXiv:2609.01183",
+   "titulo": "Harvesting the Variance Risk Premium in Nuclear and Energy Equities",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "limite de taxa no fetch"
+  },
+  {
+   "id": "url:firm-characteristics-stock-returns-brazil-ribeiro",
+   "titulo": "Firm Characteristics and Stock Returns in Brazil (Ruy M. Ribeiro)",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "PDF com URL longa demais para o fetch; data não confirmada"
+  }
+ ]
+}
