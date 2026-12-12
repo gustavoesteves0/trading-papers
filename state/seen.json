@@ -187,6 +187,13 @@
    "status": "pendente",
    "rodada": "2026-12-12",
    "obs": "PDF com URL longa demais para o fetch; data não confirmada"
+  },
+  {
+   "id": "doi:10.1590/1808-057x20262676",
+   "titulo": "Does the betting against beta strategy work in Latin American equity markets?",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "preprint SciELO 19149, postado 04/12/2026; PDF não acessível"
   }
  ]
 }
