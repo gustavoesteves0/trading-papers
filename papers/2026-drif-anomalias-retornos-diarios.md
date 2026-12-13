@@ -21,7 +21,7 @@ Elastic net prevê o retorno do mês seguinte a partir da distribuição dos úl
 - O que **não** é replicável: Long-short por decil no universo líquido da B3 (~100-150 nomes) fica concentrado; short limitado ao que tem aluguel barato.
 
 ## Lucratividade
-- Sharpe original (como reportado no paper): 1,23 (DRIF elastic net, value-weighted, bruto). FONTE SECUNDÁRIA: resumo da CXO Advisory; o PDF do SSRN não pôde ser lido nesta rodada.
+- Sharpe original (como reportado no paper): 1,23 (DRIF elastic net, value-weighted, bruto). FONTE SECUNDÁRIA: resumo da CXO Advisory. O resumo do SSRN (postado em 07/01/2026, revisado em 04/05/2026) foi lido e confirma o sinal e os autores, mas não traz números; o PDF ainda não foi lido.
 - Retorno anualizado original: 1,57%/mês bruto em média (mesma fonte secundária); cerca de 1%/mês em 2000-2024 segundo a descrição da página.
 - Período e out-of-sample: 1937 a 2024. Reestimação anual com janela expansiva (pseudo-OOS). Teste fora dos EUA: não reportado no material lido.
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)

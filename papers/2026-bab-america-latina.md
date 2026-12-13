@@ -23,27 +23,27 @@ Testa Betting Against Beta (Frazzini e Pedersen, 2014) e seus componentes: Betti
 - O que **não** é replicável: nada relevante; a questão é que o prêmio não aparece.
 
 ## Lucratividade
-- Sharpe original (como reportado no paper): não reportado (no resumo lido; o PDF não pôde ser aberto)
-- Retorno anualizado original: não reportado. Texto do resumo: "We do not reject the null hypothesis of a zero BAB or BAC premium in any of the four markets." BAV é negativo nos quatro mercados.
-- Período e out-of-sample: dados de 2005 a 2024, teste efetivo de 2008 a 2024. Robustez com a construção original de Frazzini-Pedersen, quintis e o subperíodo do boom de commodities. Sem OOS.
+- Sharpe original (como reportado no paper): BAB Brasil **0,042 mensal** (Tabela 2; média 0,003/mês, t = 0,610, p = 0,542). Anualizando por √12, como indica a nota da tabela: ≈ 0,15. BAC: -0,009 mensal; BAV: -0,088 mensal.
+- Retorno anualizado original: não reportado (média mensal BAB de 0,3%, desvio 7,0%). Alfas FF3 no Brasil estatisticamente insignificantes segundo o texto.
+- Período e out-of-sample: dados de jan/2005 a dez/2024, teste de jan/2008 a dez/2024 (N = 204 meses), média de 477,5 ações/mês, quartis com cerca de 119 ações. Robustez com a construção original de Frazzini-Pedersen, quintis e o boom de commodities (2008-2011). Sem OOS.
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
-- Sharpe após haircut: não aplicável (Sharpe não reportado)
-- Ajuste extra por custos Brasil (se houver) e motivo: não aplicável; com prêmio bruto indistinguível de zero, o líquido de custos é negativo.
-- Sharpe final usado no score: não reportado
+- Sharpe após haircut: 0,07 (sobre 0,15 anualizado)
+- Ajuste extra por custos Brasil (se houver) e motivo: o paper diz que custos e turnover não foram considerados. Não apliquei ajuste numérico porque o Sharpe já é praticamente zero; com custos, fica negativo.
+- Sharpe final usado no score: 0,07
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | Brasil direto (e LatAm). |
 | Replicabilidade | 4 | Construção padrão, dados públicos. |
-| Lucratividade esperada | 1 | Prêmio estatisticamente zero; Sharpe não reportado. |
+| Lucratividade esperada | 1 | Sharpe final 0,07: prêmio estatisticamente zero. |
 | Robustez | 1 | O resultado robusto é a *ausência* de prêmio. |
 | Custos e capacidade | 3 | Mensal; short em nomes de beta alto é viável. |
 
 Score = 25×5/5 + 25×4/5 + 20×1/5 + 15×1/5 + 15×3/5 = **61**
 
 ## Riscos e pontos de atenção
-Só o resumo foi lido; tabelas no PDF (acesso bloqueado nesta rodada). Útil como evidência contra carteiras de baixo beta / long-short BAB na B3.
+PDF lido em 2026-12-12 (estatísticas da Tabela 2 conferidas). Os alfas por fator vieram de resumo do PDF e não foram conferidos linha a linha. Útil como evidência contra carteiras de baixo beta / long-short BAB na B3.
 
 ## Backtest
 Status: não feito (a rede deste ambiente bloqueia o download de dados da B3; nenhum resultado foi simulado)
