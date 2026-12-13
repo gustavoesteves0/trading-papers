@@ -1,0 +1,14 @@
+sr_liq_10mi,sr_liq_10mi_2010,sr_liq_2010,slug,desc,sr_bruto_lag0,sr_bruto_lag1,sr_liq,ret_liq,dd,giro,custo,aluguel,sr_liq_2022,ficha
+-5.1931,-3.3033,-4.2734,reversao-diaria-liquidez,Reversão diária / provisão de liquidez (Larisch 2021; Nagel 2012),0.5873,1.1014,-6.5726,-0.5515,-1.0000,144.9922,0.9769,0.0106,-3.6085,2021-evaporating-liquidity-brasil
+-3.0834,-2.4652,-3.3856,reversao-semanal,"Reversão de curto prazo semanal (quintis, 5 dias)",0.7998,0.5801,-3.9355,-0.7299,-1.0000,163.7354,1.4537,0.0233,-2.8762,2026-reversao-curto-prazo-ajustada-industria
+-1.2210,-0.8802,-1.1136,reversao-mensal,"Reversão de curto prazo mensal (quintis, 21 dias, ajustada ao mercado)",-0.2419,-0.2285,-1.5237,-0.3603,-1.0000,38.1146,0.3454,0.0236,-0.4458,2026-reversao-curto-prazo-ajustada-industria
+-0.3283,-0.4510,-0.4650,gap-abertura,Volatilidade do gap de abertura (RBE 2026 / BCB WP 644),-0.0583,-0.0806,-0.3592,-0.0783,-0.8813,2.4717,0.0241,0.0246,-0.8816,2026-gap-abertura-brasil
+-1.2117,-0.9170,-1.0807,min-retorno-extremo,MIN: compra o quartil com a pior queda diária no mês, vende o de menor queda (RBFin 2022),-0.3028,-0.3044,-1.4645,-0.2957,-0.9998,29.7935,0.2545,0.0241,-1.1644,2022-retornos-extremos-brasil
+-0.7732,-0.3282,-0.4717,max-retorno-extremo,MAX: vende quem teve a maior alta diária do mês (RBFin 2022),0.0921,0.0420,-1.0197,-0.2517,-0.9993,30.0514,0.2557,0.0251,0.0893,2022-retornos-extremos-brasil
+-1.3341,-1.3637,-1.8582,loteria-lscore,Ações-loteria LSCORE (Barros 2026),0.3367,0.3235,-1.7677,-0.4303,-1.0000,32.0240,0.5505,0.0558,-0.5271,2026-lottery-stocks-brasil
+-0.7692,-0.4367,-0.5715,bab,Betting against beta (Balbuena e Roquete 2026),-0.1970,-0.2135,-0.9269,-0.2207,-0.9986,7.2009,0.1274,0.0382,-0.0105,2026-bab-america-latina
+0.0422,0.5011,0.4285,momentum-12-1,Momentum 12-1 clássico (quintis),0.5711,0.5079,-0.1000,-0.0592,-0.9435,13.9535,0.1293,0.0252,0.2939,2026-momentum-vol-gerenciado
+0.4656,0.6342,0.5758,momentum-vol-gerenciado,Momentum com escala de vol e chave de bear market (SSRN 7763939),0.8983,0.8790,0.3449,0.0367,-0.3067,7.1943,0.0519,0.0116,0.5247,2026-momentum-vol-gerenciado
+-0.4659,-0.2175,-0.3008,overnight-12m,"Ordenação por retorno overnight de 12 meses (Lou, Polk e Skouras 2019)",0.0263,0.0273,-0.6029,-0.1240,-0.9660,10.1939,0.0968,0.0229,-0.8900,2019-tug-of-war-overnight
+,,,turn-of-the-month,Turn-of-the-month no BOVA11 (CDI fora da janela),0.3947,0.3947,0.2283,0.1201,-0.1521,24.4693,0.0171,0.0000,-0.1516,2023-turn-of-the-month-etfs
+-0.7882,-0.7822,-0.9666,pares-cointegrados,Pares cointegrados (Caldeira e Moura 2013),0.2247,0.0276,-0.9988,-0.1018,-0.9290,23.0840,0.0958,0.0051,-1.2359,2013-selection-of-a-portfolio-of

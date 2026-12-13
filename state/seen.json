@@ -120,73 +120,73 @@
   },
   {
    "id": "ssrn:7456759",
-   "titulo": "Does Investor Attention Precede Adverse Outcomes? Brazilian Stock Market",
-   "status": "pendente",
+   "titulo": "Does Investor Attention Precede Adverse Outcomes? Evidence from the Brazilian Stock Market",
+   "status": "ficha",
    "rodada": "2026-12-12",
-   "obs": "SSRN e cópia do OpenAlex recusam leitura automatizada; metadados via OpenAlex ok. Baixar manualmente para inbox/"
+   "obs": "ficha papers/2026-does-investor-attention-precede-adverse.md"
   },
   {
    "id": "ssrn:7466186",
    "titulo": "Factor Momentum and the Momentum Factor: Evidence from Emerging Markets",
    "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "página SSRN inacessível; retentar"
+   "obs": "Resumo agora lido (Crossref): fator-momentum explica o momentum de ações em emergentes, EXCETO na América Latina, onde o momentum é mais forte e sobra alfa residual 'marginalmente significativo'. Sem números no resumo; busca web não achou versão aberta. Precisa do PDF (inbox/) para extrair retornos "
   },
   {
    "id": "ssrn:6314509",
-   "titulo": "Declining Relevance of Seasonal Return Patterns in Emerging Equity Markets",
-   "status": "pendente",
+   "titulo": "Market Adaptation and the Declining Relevance of Seasonal Return Patterns in Emerging Equity Markets",
+   "status": "descartado",
    "rodada": "2026-12-12",
-   "obs": "resumo via Crossref: turn-of-the-month em 21 emergentes 2005-2024, enfraquece após 2015; sem números de retorno. PDF do SSRN inacessível"
+   "obs": "Retentado: só EGARCH/convergência sobre índices de 21 emergentes (2005-2024), sem carteira nem retorno de estratégia. Resultado útil como alerta: efeito turn-of-the-month era relevante antes de 2015 e caiu muito depois, reaparecendo só em estresse. Usar como haircut extra na ficha de TOM (Chen, Shin"
   },
   {
    "id": "ssrn:7523679",
-   "titulo": "Asymmetric Reversals (NBER w35840)",
+   "titulo": "Asymmetric Reversals (NBER w35840; CEPR DP21967; SFI RP 26-66)",
    "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "resumo SSRN lido, sem números; PDF do SSRN e do NBER inacessíveis"
+   "obs": "Resumo lido de novo: retornos decompostos em SYS (risco sistemático + informação pública, continua) e RES (resíduo, reverte); reversão do resíduo é assimétrica (choques positivos revertem mais devagar); fator AIR absorve IVOL e outras anomalias de curto prazo. Nenhuma fonte aberta com números (NBER "
   },
   {
    "id": "ssrn:7176418",
-   "titulo": "Time-Series Momentum across the Capital Structure",
-   "status": "pendente",
+   "titulo": "Time-Series Momentum across the Capital Structure (OpenAlex: Momentum across the Capital Structure)",
+   "status": "descartado",
    "rodada": "2026-12-12",
-   "obs": "só resumo sem números"
+   "obs": "Retentado: resumo é essencialmente teórico (equity como call; variância precificada gera TSM em firmas arriscadas, alavancagem gera reversão) com teste em ações e bonds corporativos dos EUA; sem números. Ideia testável na B3 (TSM só em ações de alta vol/alavancagem), mas sem resultado de retorno no "
   },
   {
    "id": "ssrn:7104118",
    "titulo": "Equity Return Anomalies in the Machine Age",
-   "status": "pendente",
+   "status": "descartado",
    "rodada": "2026-12-12",
-   "obs": "página SSRN inacessível"
+   "obs": "Retentado: sinal depende de downloads de máquina no EDGAR (SEC), sem análogo na CVM; estudo de eficiência, sem estratégia própria nem números no resumo."
   },
   {
    "id": "ssrn:7689878",
-   "titulo": "Twin Anomalies: Idiosyncratic Volatility and Short-term Idiosyncratic Momentum",
+   "titulo": "Twin Anomalies in the Stock Markets: Idiosyncratic Volatility and Short-term Idiosyncratic Momentum",
    "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "página SSRN inacessível"
+   "obs": "Resumo lido (Crossref): SIMOM (momentum idiossincrático de 1 mês) quase subsume o prêmio IVOL na Coreia e adiciona poder explicativo nos EUA. Sem números de retorno/Sharpe no resumo; precisa do PDF. Prioridade baixa (explicação de anomalia, mas Coreia é emergente e o sinal só usa retornos diários)."
   },
   {
    "id": "ssrn:7228620",
-   "titulo": "Factor Neutralization and Risk-Budgeted Scaling",
-   "status": "pendente",
+   "titulo": "Factor Neutralization and Risk-Budgeted Scaling: Evidence from Long-Short Anomaly Portfolios",
+   "status": "descartado",
    "rodada": "2026-12-12",
-   "obs": "resumo lido: Sharpe médio dos alvos 2,25 -> 3,57 com neutralização FF5+mom, ambíguo; precisa do PDF"
+   "obs": "Retentado: é engenharia de carteira (neutralizar FF5+momentum e escalar) sobre 133 estratégias do Open Source Asset Pricing dos EUA, não uma estratégia nova. Números do resumo: Sharpe médio dos alvos 2,25 -> 3,57 com neutralização; retorno 6,62% -> 9,93% a.a. com escala c=1,50 (vs 8,73% bruto com c="
   },
   {
    "id": "arXiv:2609.01183",
-   "titulo": "Harvesting the Variance Risk Premium in Nuclear and Energy Equities",
-   "status": "pendente",
+   "titulo": "Harvesting the Variance Risk Premium in Nuclear and Energy Equities: A Short-Put Portfolio Derisking Strategy",
+   "status": "ficha",
    "rodada": "2026-12-12",
-   "obs": "resumo lido via papers.cool: short puts em ações nucleares dos EUA, sem Sharpe no resumo e antes de custos; PDF no arXiv com limite de taxa"
+   "obs": "ficha papers/2026-harvesting-the-variance-risk-premium.md"
   },
   {
    "id": "url:firm-characteristics-stock-returns-brazil-ribeiro",
-   "titulo": "Firm Characteristics and Stock Returns in Brazil (Ruy M. Ribeiro)",
+   "titulo": "Firm Characteristics and Stock Returns in Brazil",
    "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "EBFin 2024 (idade não é motivo de descarte). Resumo cita alfas significativos e OOS, sem números; PDF com URL longa demais para o fetch -> baixar manualmente para inbox/"
+   "obs": "Achada versão SSRN 4801117 (resumo igual: >24 características, momentum/liquidez/tamanho/volatilidade dominam variáveis contábeis, alfas significativos e bom OOS), mas sem números. PDF continua inacessível por ferramenta: baixar manualmente para inbox/. Prioridade alta (Brasil + sinais de preço). Ve"
   },
   {
    "id": "doi:10.1590/1808-057x20262676",
@@ -201,6 +201,286 @@
    "status": "ficha",
    "rodada": "2026-12-12",
    "obs": "ago/2025, incluído por pedido do Gustavo (não descartar por idade na primeira busca)"
+  },
+  {
+   "id": "doi:10.5935/0034-7140.e022026",
+   "titulo": "A note on stocks opening price gaps for Brazil (versão WP: Is the Risk of the Opening Price Gap Priced?, BCB WP 644)",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-gap-abertura-brasil.md"
+  },
+  {
+   "id": "url:puc-rio-dissertacao-larisch-2021",
+   "titulo": "Evaporating Liquidity in Brazil (dissertação de mestrado, PUC-Rio)",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2021-evaporating-liquidity-brasil.md"
+  },
+  {
+   "id": "url:rbfin-4785-caldeira-moura-2013",
+   "titulo": "Selection of a Portfolio of Pairs Based on Cointegration: A Statistical Arbitrage Strategy",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2013-selection-of-a-portfolio-of.md"
+  },
+  {
+   "id": "doi:10.12660/rbfin.v24n1.2026.94372",
+   "titulo": "Identificando sinais esparsos para o Ibovespa",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-identificando-sinais-esparsos-para-o.md"
+  },
+  {
+   "id": "doi:10.1590/1808-057x202112150",
+   "titulo": "Behavior of stock prices due to the lock-up period expiration in IPOs and follow-ons",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2021-behavior-of-stock-prices-due.md"
+  },
+  {
+   "id": "doi:10.3386/w31839",
+   "titulo": "Daily Momentum and New Investors in an Emerging Stock Market (versão AEA 2025: ... in Emerging Stock Markets)",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2023-daily-momentum-novos-investidores.md"
+  },
+  {
+   "id": "doi:10.61190/fsr.v31i3.3338",
+   "titulo": "Return-enhancing strategies with international ETFs: Exploiting the turn-of-the-month effect",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2023-turn-of-the-month-etfs.md"
+  },
+  {
+   "id": "doi:10.12660/rbfin.v20n1.2022.84384",
+   "titulo": "Can extreme returns predict the cross-section of expected returns in the Brazilian market?",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2022-retornos-extremos-brasil.md"
+  },
+  {
+   "id": "doi:10.1016/j.jfineco.2018.05.009",
+   "titulo": "Market Intraday Momentum (WP: Intraday Momentum: The First Half-Hour Return Predicts the Last Half-Hour Return)",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2018-market-intraday-momentum-wp-intraday.md"
+  },
+  {
+   "id": "doi:10.1016/j.jfineco.2019.03.011",
+   "titulo": "A Tug of War: Overnight Versus Intraday Expected Returns",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2019-tug-of-war-overnight.md"
+  },
+  {
+   "id": "doi:10.1016/j.finmar.2021.100619",
+   "titulo": "Intraday time series momentum: Global evidence and links to market characteristics",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2021-intraday-time-series-momentum-global.md"
+  },
+  {
+   "id": "doi:10.1016/j.pacfin.2025.102900",
+   "titulo": "Index-tracking rigidity and arbitrage opportunities in MSCI index reconstitutions",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2025-indextracking-rigidity-and-arbitrage-opportunities.md"
+  },
+  {
+   "id": "ssrn:7323419",
+   "titulo": "\"Beat the Market\" Revisited: An Independent Replication and Statistical Audit of an Intraday Momentum Strategy",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-beat-the-market-revisited-an.md"
+  },
+  {
+   "id": "ssrn:7290621",
+   "titulo": "Out-of-Sample Evaluation of an Intraday Momentum Strategy for the S&P 500 ETF (SPY)",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-outofsample-evaluation-of-an-intraday.md"
+  },
+  {
+   "id": "ssrn:7763939",
+   "titulo": "Six Remixed Anomalies, One Frozen Test: Volatility-Managed Momentum with a Bear-Market Switch Survives; the Turn of the ",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-momentum-vol-gerenciado.md"
+  },
+  {
+   "id": "ssrn:7313598",
+   "titulo": "Sectoral Intramonth Momentum Cycle: Exploiting Turn-of-the-Month Patterns in Sector ETF Strategies",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-sectoral-intramonth-momentum-cycle-exploiting.md"
+  },
+  {
+   "id": "ssrn:7733420",
+   "titulo": "The Variance Risk Premium in NIFTY Index Options: Smaller than It Looks, Priced in the Wings, and Paid for Tail Risk",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2026-the-variance-risk-premium-in.md"
+  },
+  {
+   "id": "url:rbfin-56744-galdi-lima-pead-brasil",
+   "titulo": "Value & Growth Investing and PEAD in Brazil",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ficha papers/2016-value-growth-investing-and-pead.md"
+  },
+  {
+   "id": "url:insper-wp-2017-loan-fee-dispersion (doi:10.11132/bib.sauz6802)",
+   "titulo": "Loan fee dispersion and the cross-section of returns",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "Brasil, 2007-2013: dispersão das taxas de aluguel entre contratos da mesma ação no mesmo dia é o melhor preditor da cross-section, melhor que taxa média, short interest ou days-to-cover. Sem números no material acessível; PDF ('R_Working paper_2017_Loan fee dispersion_TC.pdf') sem URL direta. Priori"
+  },
+  {
+   "id": "doi:10.1007/s11156-024-01319-8",
+   "titulo": "Investor clientele and intraday patterns in the cross section of stock returns",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "Confirma o padrão de Heston-Korajczyk-Sadka (retorno de ação no mesmo horário em dias anteriores prevê o retorno naquele horário) em ações do BRASIL e do Reino Unido; fraco na China. Sem números acessíveis (Springer pago, repositório sem PDF)."
+  },
+  {
+   "id": "url:insper-2024-giosa-premio-risco-vol-ibovespa",
+   "titulo": "Prêmio de risco na volatilidade implícita em opções do índice IBOVESPA (dissertação, Insper)",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "Brasil, VRP em opções de Ibovespa: três estratégias delta-neutras vendendo puts e vendendo futuro (5% OTM, ATM, 5% ITM); a 5% OTM teve retorno absoluto positivo e significativo, mas nenhuma bateu CDI/carteira eficiente. Sem números na página; PDF sem link direto. Baixar manualmente."
+  },
+  {
+   "id": "doi:10.1002/fut.22512",
+   "titulo": "The asymmetry in day and night option returns: Evidence from an emerging market",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "Nifty (Índia): venda de opções delta-hedgeada ganha overnight e perde intradiário; o VRP é prêmio por risco overnight. Implicação direta para B3: vender opções de IBOV/BOVA11 no fechamento e recomprar/hedgear na abertura. Sem números no resumo; artigo pago."
+  },
+  {
+   "id": "ssrn:7010198",
+   "titulo": "Exploiting the Overnight Market Anomaly in Indian Markets: Can Excess Returns Survive Market Frictions",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "Futuro de NIFTY comprado só overnight (entra perto do fechamento, sai na abertura), com custos, slippage, margem e tributos reais, 6 anos. Resumo não traz números. Muito portável (WIN/IND overnight). Precisa do PDF."
+  },
+  {
+   "id": "url:insper-2016-carreira-efeito-indice-ibovespa",
+   "titulo": "Decompondo o efeito índice no Ibovespa em componentes de demanda e de informação (dissertação, Insper)",
+   "status": "pendente",
+   "rodada": "2026-12-12",
+   "obs": "Ibovespa 2011-2016, retornos intradiários incluindo leilão de fechamento: 23 inclusões e 24 exclusões com retornos anormais de sinal oposto ao esperado (pressão de arbitradores); antes de 2014 o efeito revertia rápido, após a mudança para free float os excessos persistiram. Sem números na página; PD"
+  },
+  {
+   "id": "doi:10.3390/ijfs14070182",
+   "titulo": "Conditional-Mean Predictive Precedence and Information Concentration in a Commodity-Dependent Equity Market: Evidence fr",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Lead-lag Petrobras->Ibovespa existe na média condicional, mas o próprio paper mostra que não gera ganho fora da amostra (RMSE ratio 1,002, R2 OOS -0,003, DM p=0,451). Resultado nulo útil: não perder tempo com esse lead-lag diário."
+  },
+  {
+   "id": "url:ufjf-2021-viegas-vencimento-opcoes",
+   "titulo": "A hipótese da eficiência de mercado e um estudo de eventos a partir da data de vencimento de opções (monografia UFJF)",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Um único vencimento (jan/2020) e 5 ações; sem estratégia; resumo e tabelas se contradizem. Amostra pequena demais para qualquer conclusão sobre efeito de vencimento na B3."
+  },
+  {
+   "id": "url:ufpe-gestaoorg-21565-ex-dividendos-jscp",
+   "titulo": "A tributação e o comportamento dos preços das ações nos dias ex-dividendos e ex-JSCP: uma análise empírica no Brasil",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Sem estratégia: só razão de queda de preço no dia ex (dividendos 0,507-0,539; JSCP 0,482-0,497, i.e., preço cai só ~metade do provento, 1996-2002, 378 eventos). Amostra antiga e regime tributário mudou; mas sugere testar 'dividend capture' na B3 com COTAHIST (preço de fechamento na data com e ex) e "
+  },
+  {
+   "id": "url:rbfin-97897-cabral-matsushita-2026",
+   "titulo": "Order flow and price formation in closing call auctions: Evidence from the Brazilian stock market",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Regressões em painel de retornos do leilão de fechamento sobre pressão de ordens limitadas e agressividade (379 ações, 2021-2025); sem carteira, sem retornos de estratégia. Útil como insumo para estratégia de provisão de liquidez no leilão de fechamento (efeitos maiores em ações pequenas/ilíquidas)."
+  },
+  {
+   "id": "url:rbfin-85468-meurer-fluxo-estrangeiro",
+   "titulo": "Foreign portfolio investment flows, expectations, and Brazilian stock market returns",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "VAR/VEC e Granger mensais 2003-2018 entre fluxo estrangeiro e Ibovespa; sem regra de trading nem resultado fora da amostra."
+  },
+  {
+   "id": "url:puc-rio-2026-godinho-fatos-relevantes",
+   "titulo": "Legal requirements for disclosure of material facts in Brazil: Noisy announcements or relevant information? (dissertação",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Estudo de eventos de fatos relevantes (CAR [-3,+3] +1,01% notícias positivas, -1,88% negativas, set/2021-ago/2025) e RDD em volta do corte do Ibovespa; sem estratégia; janela inclui pré-evento (não negociável); classificação positiva/negativa ex-post."
+  },
+  {
+   "id": "ssrn:7361499",
+   "titulo": "Has the Correlation Risk Premium Been Competed Away? Evidence from Implied and Realized Correlation, 2006-2026",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Medição, sem carteira: prêmio de correlação (COR1M vs realizada) caiu de 10,70 pontos (2010-2014) para -1,86 (2022-2026), t=-5,85, quebra em nov/2014. Alerta importante: dispersão long-index-vol/short-single-vol parece lotada nos EUA. Na B3 não há índice de correlação implícita e opções de single st"
+  },
+  {
+   "id": "doi:10.5281/zenodo.23355138",
+   "titulo": "One Premium in Four Disguises: Volatility Arbitrage, Implied Correlation and the (Apparent) Decay of the Dispersion Prem",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Estratégias de vol (calendário VIX, dispersão, skew) não ganham além do VRP simples; nenhuma passa Bonferroni; só a escala proporcional ao VIX sobrevive OOS (Sharpe 0,57-0,79) e ainda é explicada pelo prêmio simples. Depende de futuros de VIX e índices Cboe sem equivalente na B3."
+  },
+  {
+   "id": "ssrn:7046559",
+   "titulo": "The Variance Risk Premium Across Markets and Regimes: A Downside, Crash-Conditional Risk Premium, Not Harvestable Carry",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Tese é justamente que o VRP não é carrego colhível (cauda esquerda irredutível); sem estratégia com retorno; útil como argumento de risco para fichas de venda de vol."
+  },
+  {
+   "id": "ssrn:6212458",
+   "titulo": "Early Birds Get the Vol: Morning Volatility Uncertainty and Variance Risk Premium",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Sinal é o VVIX às 10h (EUA) para ativos de variância (Sharpe >2 reportado, inclusive após custos), mas B3 não tem VVIX, futuros de VIX nem swaps de variância líquidos; não replicável."
+  },
+  {
+   "id": "doi:10.1016/j.jbankfin.2026.107870",
+   "titulo": "Options traders, short-term reversals, and return predictability",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Sinal exige posições de clientes em opções por ação (dados tipo ISE/CBOE open-close); B3 não publica fluxo de opções por tipo de investidor por ativo nesse detalhe. Sem números no resumo."
+  },
+  {
+   "id": "arXiv:2609.35359",
+   "titulo": "From Cointegration to Out-of-Sample Failure: A Pairs-Trading Case Study on PEP-KO",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Estudo de caso de um único par; conclusão é falha fora da amostra por enfraquecimento da reversão. Útil como alerta para a ficha de pares no Brasil (Caldeira e Moura), não como estratégia."
+  },
+  {
+   "id": "arXiv:2511.12490",
+   "titulo": "Discovery of a 13-Sharpe OOS Factor: Drift Regimes Unlock Hidden Cross-Sectional Predictability",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Sharpe OOS >13 com 158,6% a.a. em ações do S&P 500 é implausível (sinal de vazamento de dados/look-ahead); autor único, sem revisão. Descartado por credibilidade, não por idade."
+  },
+  {
+   "id": "arXiv:2612.11507",
+   "titulo": "Forecasting Index Rebalancing with Private Inventories",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Principalmente teoria de jogos (equilíbrios bayesianos entre dois traders antes de rebalanceamento); teste empírico só mostra que previsões diárias acompanham retornos acumulados em 15 revisões MSCI dos EUA, sem carteira/Sharpe no resumo."
+  },
+  {
+   "id": "arXiv:2507.04481",
+   "titulo": "Does Overnight News Explain Overnight Returns?",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Explica overnight vs intradiário com tópicos de 2,4 milhões de notícias; previsões OOS existem mas sem números de carteira no resumo e exige corpus de notícias em inglês por ação. Baixa replicabilidade para B3."
+  },
+  {
+   "id": "url:utfpr-2025-cusum-ibovespa",
+   "titulo": "Application of the CUSUM chart to the Ibovespa: a statistical control approach for trading strategies (TCC UTFPR)",
+   "status": "descartado",
+   "rodada": "2026-12-12",
+   "obs": "Trabalho de conclusão sem números no resumo; regra de timing (CUSUM) apresentada como redução de risco, não retorno; baixa qualidade de evidência."
   }
  ]
 }
