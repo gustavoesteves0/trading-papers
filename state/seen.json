@@ -109,7 +109,7 @@
    "titulo": "Human capital in asset pricing: Brazilian stock market",
    "status": "descartado",
    "rodada": "2026-12-12",
-   "obs": "abr/2025, fora da janela; sem estratégia"
+   "obs": "estudo de regressão de preços de ativos, sem estratégia (idade não é motivo de descarte)"
   },
   {
    "id": "ssrn:7524338",
@@ -123,7 +123,7 @@
    "titulo": "Does Investor Attention Precede Adverse Outcomes? Brazilian Stock Market",
    "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "página SSRN inacessível; retentar"
+   "obs": "SSRN e cópia do OpenAlex recusam leitura automatizada; metadados via OpenAlex ok. Baixar manualmente para inbox/"
   },
   {
    "id": "ssrn:7466186",
@@ -137,7 +137,7 @@
    "titulo": "Declining Relevance of Seasonal Return Patterns in Emerging Equity Markets",
    "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "página SSRN inacessível; retentar"
+   "obs": "resumo via Crossref: turn-of-the-month em 21 emergentes 2005-2024, enfraquece após 2015; sem números de retorno. PDF do SSRN inacessível"
   },
   {
    "id": "ssrn:7523679",
@@ -184,9 +184,9 @@
   {
    "id": "url:firm-characteristics-stock-returns-brazil-ribeiro",
    "titulo": "Firm Characteristics and Stock Returns in Brazil (Ruy M. Ribeiro)",
-   "status": "descartado",
+   "status": "pendente",
    "rodada": "2026-12-12",
-   "obs": "EBFin 2024 (fora da janela de 12 meses); resumo sem números"
+   "obs": "EBFin 2024 (idade não é motivo de descarte). Resumo cita alfas significativos e OOS, sem números; PDF com URL longa demais para o fetch -> baixar manualmente para inbox/"
   },
   {
    "id": "doi:10.1590/1808-057x20262676",
@@ -194,6 +194,13 @@
    "status": "ficha",
    "rodada": "2026-12-12",
    "obs": "preprint SciELO 19149, postado 04/12/2026; PDF lido"
+  },
+  {
+   "id": "arXiv:2508.13429",
+   "titulo": "AlphaX: An AI-Based Value Investing Strategy for the Brazilian Stock Market",
+   "status": "ficha",
+   "rodada": "2026-12-12",
+   "obs": "ago/2025, incluído por pedido do Gustavo (não descartar por idade na primeira busca)"
   }
  ]
 }
