@@ -7,7 +7,7 @@ id: "doi:10.5935/0034-7140.e022026"
 tipo: valor-relativo
 mercado_original: "Ações Brasil (constituintes do Ibovespa)"
 aplicavel_brasil: sim
-score: 62
+score: 65
 veredito: "ignorar (reprovada no backtest)"
 data_analise: 2026-12-12
 ---
@@ -24,19 +24,19 @@ Ações à vista + aluguel para a ponta vendida (ou hedge parcial com WIN/BOVA11
 - Período e out-of-sample: Sem OOS formal; sinal é ex-ante (formado com dados do ano anterior). Amostra 2001-2024, 5.946 dias.
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: não aplicável (Sharpe não reportado)
-- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -0,36. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
-- Sharpe final usado no score: -0,36
+- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -0,18. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
+- Sharpe final usado no score: -0,18
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | ações Brasil direto, Ibovespa |
 | Replicabilidade | 5 | só precisa de abertura/fechamento diários e composição do índice; regra explícita |
-| Lucratividade esperada | 0 | Sharpe final -0,36 (negativo no backtest: nota 0). |
-| Robustez | 1 | alfa robusto a modelos, mas sem OOS e com quebra de regime (negativo 2002-2008, positivo 2009-2024) Backtest B3: Sharpe líquido -0,36. |
-| Custos e capacidade | 3 | giro anual baixo, universo líquido; aluguel na ponta curta é o principal custo Custo + aluguel medidos na B3: 4,87% a.a. |
+| Lucratividade esperada | 0 | Sharpe final -0,18 (negativo no backtest: nota 0). |
+| Robustez | 1 | alfa robusto a modelos, mas sem OOS e com quebra de regime (negativo 2002-2008, positivo 2009-2024) Backtest B3: Sharpe líquido -0,18. |
+| Custos e capacidade | 4 | giro anual baixo, universo líquido; aluguel na ponta curta é o principal custo Custo + aluguel medidos na B3: 1,81% a.a. |
 
-Score = 25×5/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×3/5 = **62**
+Score = 25×5/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×4/5 = **65**
 
 ## Riscos e pontos de atenção
 Mudança de regime: o resultado vem todo de 2009-2024; antes disso a estratégia perdeu dinheiro. Long de alta volatilidade de gap = exposição a small/high-beta dentro do Ibovespa e a eventos (resultados, notícias overnight). Paper sem custos nem aluguel; inconsistência de tabelas (legenda de significância e início em 2000 vs 2001). Sem Sharpe reportado.
@@ -48,7 +48,7 @@ Fontes lidas:
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/gap-abertura`](../backtests/gap-abertura/resultado.md): Sharpe bruto -0,06 (mesmo fechamento) / -0,08 (executando no dia seguinte); **líquido -0,36** (2002+), -0,47 (2010+), -0,88 (2022+); com capital de R$ 10 mi: -0,33.
+- [`backtests/gap-abertura`](../backtests/gap-abertura/resultado.md): Sharpe bruto -0,06 (mesmo fechamento) / -0,08 (executando no dia seguinte); **líquido -0,18** (2002+), -0,31 (2010+), -0,74 (2022+); com capital de R$ 10 mi: -0,15.
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
 - [`backtests/gap-abertura`](../backtests/gap-abertura/resultado.md): Sharpe bruto -0,06 (mesmo fechamento) / -0,08 (executando no dia seguinte); **líquido -0,36** (2002+), -0,47 (2010+), -0,88 (2022+); com capital de R$ 10 mi: -0,33.
 

@@ -29,16 +29,16 @@ Testa Betting Against Beta (Frazzini e Pedersen, 2014) e seus componentes: Betti
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: 0,07 (sobre 0,15 anualizado)
 - Ajuste extra por custos Brasil (se houver) e motivo: o paper diz que custos e turnover não foram considerados. Não apliquei ajuste numérico porque o Sharpe já é praticamente zero; com custos, fica negativo.
-- Sharpe final usado no score: -0,93 (backtest B3 líquido, menor que o do paper com haircut)
+- Sharpe final usado no score: -0,74 (backtest B3 líquido, menor que o do paper com haircut)
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | Brasil direto (e LatAm). |
 | Replicabilidade | 4 | Construção padrão, dados públicos. |
-| Lucratividade esperada | 0 | Sharpe final -0,93 (backtest B3 líquido; negativo: nota 0). |
+| Lucratividade esperada | 0 | Sharpe final -0,74 (backtest B3 líquido; negativo: nota 0). |
 | Robustez | 1 | O resultado robusto é a *ausência* de prêmio. Não se sustentou no backtest da B3. |
-| Custos e capacidade | 1 | Mensal; short em nomes de beta alto é viável. Custo + aluguel medidos na B3: 16,56% a.a. |
+| Custos e capacidade | 1 | Mensal; short em nomes de beta alto é viável. Custo + aluguel medidos na B3: 12,36% a.a. |
 
 Score = 25×5/5 + 25×4/5 + 20×0/5 + 15×1/5 + 15×1/5 = **51**
 
@@ -47,4 +47,4 @@ PDF lido em 2026-12-12 (estatísticas da Tabela 2 conferidas). Os alfas por fato
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/bab`](../backtests/bab/resultado.md): Sharpe bruto -0,20 (mesmo fechamento) / -0,21 (dia seguinte); **líquido -0,93** (2002+), -0,57 (2010+), -0,01 (2022+); capital R$ 10 mi: -0,77.
+- [`backtests/bab`](../backtests/bab/resultado.md): Sharpe bruto -0,20 (mesmo fechamento) / -0,21 (dia seguinte); **líquido -0,74** (2002+), -0,38 (2010+), 0,10 (2022+); capital R$ 10 mi: -0,58.

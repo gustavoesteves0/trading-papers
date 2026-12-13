@@ -49,6 +49,7 @@ def main():
     eq, etf = carregar_cotahist()
     wide = lambda col: eq.pivot(index="data", columns="ticker", values=col).sort_index()
     close, opn, vol, neg = wide("ult"), wide("abe"), wide("vol"), wide("neg")
+    high, low = wide("max"), wide("min")
     ofc, ofv = wide("ofc"), wide("ofv")
     ok = (ofc > 0) & (ofv > 0) & (ofv >= ofc)
     mid = ((ofc + ofv) / 2).where(ok)
@@ -95,7 +96,7 @@ def main():
     cdi = pd.Series({pd.to_datetime(x["data"], dayfirst=True): float(x["valor"]) / 100 for x in cdi}).sort_index()
 
     etfw = etf.pivot_table(index="data", columns="ticker", values="ult")
-    pd.to_pickle(dict(close=close, open=opn, mid=mid, vol=vol, neg=neg, hs=hs, ret=ret,
+    pd.to_pickle(dict(high=high, low=low, close=close, open=opn, mid=mid, vol=vol, neg=neg, hs=hs, ret=ret,
                       ret_oc=ret_oc, ret_on=ret_on, cdi=cdi, etf=etfw, cobertura=pd.Series(cobertura)),
                  D / "panel.pkl")
     print("painel:", close.shape, "cobertura Yahoo:", pd.Series(cobertura).mean().round(3),

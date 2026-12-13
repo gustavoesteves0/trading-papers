@@ -7,7 +7,7 @@ id: "url:rbfin-4785-caldeira-moura-2013"
 tipo: valor-relativo
 mercado_original: "Ações Brasil (50 maiores pesos do Ibovespa)"
 aplicavel_brasil: sim
-score: 56
+score: 59
 veredito: "ignorar (reprovada no backtest)"
 data_analise: 2026-12-12
 ---
@@ -24,19 +24,19 @@ Ações à vista + aluguel (BTB da B3) para a ponta vendida; universo líquido. 
 - Período e out-of-sample: OOS jan/2006-out/2012 (janelas rolantes de formação 1 ano/negociação 4 meses).
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: 0,67
-- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -1,00. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
-- Sharpe final usado no score: -1,00
+- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -0,91. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
+- Sharpe final usado no score: -0,91
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | ações Brasil, Ibovespa |
 | Replicabilidade | 5 | regras explícitas, dados públicos |
-| Lucratividade esperada | 0 | Sharpe final -1,00 (negativo no backtest: nota 0). |
-| Robustez | 1 | um único período 2006-2012, seleção dos 20 pares por Sharpe in-sample, sem atualização pós-2012; literatura global mostra decaimento de pairs trading Backtest B3: Sharpe líquido -1,00. |
-| Custos e capacidade | 1 | custos modelados, mas breakeven de 0,20%/operação é apertado; aluguel em ações do Ibovespa disponível Custo + aluguel medidos na B3: 10,09% a.a. |
+| Lucratividade esperada | 0 | Sharpe final -0,91 (negativo no backtest: nota 0). |
+| Robustez | 1 | um único período 2006-2012, seleção dos 20 pares por Sharpe in-sample, sem atualização pós-2012; literatura global mostra decaimento de pairs trading Backtest B3: Sharpe líquido -0,91. |
+| Custos e capacidade | 2 | custos modelados, mas breakeven de 0,20%/operação é apertado; aluguel em ações do Ibovespa disponível Custo + aluguel medidos na B3: 9,18% a.a. |
 
-Score = 25×5/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×1/5 = **56**
+Score = 25×5/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×2/5 = **59**
 
 ## Riscos e pontos de atenção
 Paper antigo (2013): pares por cointegração tendem a decair (ver descarte do caso PEP-KO arXiv 2609.35359 nesta rodada). Inconsistências internas em Sharpe, volatilidade e custos. Stop de 7% e limiares de saída precisam ser re-especificados. Mudanças de estrutura (fusões, privatizações, troca de classes ON/PN) quebram pares.
@@ -46,14 +46,15 @@ Fontes lidas:
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/pares-cointegrados`](../backtests/pares-cointegrados/resultado.md): Sharpe bruto 0,22 (mesmo fechamento) / 0,03 (executando no dia seguinte); **líquido -1,00** (2002+), -0,97 (2010+), -1,24 (2022+); com capital de R$ 10 mi: -0,79.
+- [`backtests/pares-cointegrados`](../backtests/pares-cointegrados/resultado.md): Sharpe bruto 0,22 (mesmo fechamento) / 0,03 (executando no dia seguinte); **líquido -0,91** (2002+), -0,87 (2010+), -1,14 (2022+); com capital de R$ 10 mi: -0,70.
+
 
 **Replicação por período (backtest B3, Sharpe anualizado):**
 
 | Período | Bruto, mesmo fechamento | Bruto, dia seguinte | Líquido |
 |---|---|---|---|
-| 2006-2012 (período do paper) | 1,02 | 0,85 | -0,37 |
-| 2013-2019 | 0,34 | -0,02 | -0,91 |
-| 2020-2026 | -0,42 | -0,56 | -1,27 |
+| 2006-2012 (período do paper) | 1,02 | 0,85 | -0,28 |
+| 2013-2019 | 0,34 | -0,02 | -0,80 |
+| 2020-2026 | -0,42 | -0,56 | -1,19 |
 
-No período do próprio paper o resultado bruto se aproxima do reportado (1,02 contra 1,34). Depois da publicação, o efeito some, e com os custos medidos na B3 a estratégia já era negativa no período original.
+No período do próprio paper o resultado bruto se aproxima do reportado (1,34). Depois da publicação o efeito some, e com os custos medidos na B3 a estratégia já era negativa no período original.

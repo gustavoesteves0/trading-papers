@@ -34,6 +34,7 @@ VARIANTES = [
     ("bruto, executa no fechamento seguinte", dict(lag=1, mult_custo=0, mult_aluguel=0)),
     ("**líquido (base)**", dict(lag=1)),
     ("líquido, custos e aluguel x2", dict(lag=1, mult_custo=2, mult_aluguel=2)),
+    ("líquido, sem doar a ponta comprada", dict(lag=1, doar=False)),
     ("líquido, capital R$ 10 mi por ponta", dict(lag=1, capital=10e6)),
     ("líquido, capital R$ 200 mi por ponta", dict(lag=1, capital=200e6)),
 ]
@@ -106,7 +107,7 @@ Ficha relacionada: [`papers/{ficha}.md`](../../papers/{ficha}.md). Metodologia e
 - Universo padrão: top {n} ações por volume mediano de 63 dias (uma classe por empresa, preço ≥ R$ 1, negociada em ≥ 90% dos dias).
 - Amostra: 2002 até {base.index.max().date()} (sinal começa a ser calculado em 2001).
 - Giro anual (soma de |Δpeso| sobre o capital): {str(round(giro,1)).replace(".", ",")}x
-- Custo de transação médio: {fmt(custo_aa)} a.a.; aluguel médio: {fmt(alug_aa)} a.a.
+- Custo de transação médio: {fmt(custo_aa)} a.a.; aluguel líquido (pago na ponta vendida menos recebido na comprada): {fmt(alug_aa)} a.a.
 - Correlação diária com o mercado igual-ponderado: {fmt(corr, False)}
 
 ## Resultado

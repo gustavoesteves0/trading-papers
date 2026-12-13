@@ -7,7 +7,7 @@ id: "doi:10.1016/j.jfineco.2019.03.011"
 tipo: valor-relativo
 mercado_original: "Ações EUA 1993-2013 (sem microcaps); 22 futuros de índice; 9 mercados não-EUA no apêndice"
 aplicavel_brasil: sim
-score: 46
+score: 49
 veredito: "ignorar (reprovada no backtest)"
 data_analise: 2026-12-12
 ---
@@ -24,19 +24,19 @@ Ações à vista: comprar no leilão de fechamento e vender no leilão de abertu
 - Período e out-of-sample: Sem OOS formal; evidência internacional (9 mercados) e em futuros funciona como validação externa.
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: não aplicável (Sharpe não reportado)
-- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -0,60. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
-- Sharpe final usado no score: -0,60
+- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -0,46. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
+- Sharpe final usado no score: -0,46
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 3 | EUA, mas a decomposição é trivial de portar para B3 com aberturas do COTAHIST |
 | Replicabilidade | 5 | só abertura/fechamento diários |
-| Lucratividade esperada | 0 | Sharpe final -0,60 (negativo no backtest: nota 0). |
-| Robustez | 1 | JFE, 20 anos, internacional e futuros, t-stats altíssimos Backtest B3: Sharpe líquido -0,60. |
-| Custos e capacidade | 1 | versão pura overnight/intradiário exige 2 trades por dia; como sinal mensal os custos são baixos Custo + aluguel medidos na B3: 11,97% a.a. |
+| Lucratividade esperada | 0 | Sharpe final -0,46 (negativo no backtest: nota 0). |
+| Robustez | 1 | JFE, 20 anos, internacional e futuros, t-stats altíssimos Backtest B3: Sharpe líquido -0,46. |
+| Custos e capacidade | 2 | versão pura overnight/intradiário exige 2 trades por dia; como sinal mensal os custos são baixos Custo + aluguel medidos na B3: 9,33% a.a. |
 
-Score = 25×3/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×1/5 = **46**
+Score = 25×3/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×2/5 = **49**
 
 ## Riscos e pontos de atenção
 Retornos 'só overnight' de carteiras long-short não são realizáveis sem pagar leilões de abertura/fechamento todo dia. Na B3, o pregão abre após a abertura de NY e o 'overnight' carrega o fechamento americano e notícias de Ásia/Europa. Clientela diferente (varejo vs institucional) no Brasil pode inverter padrões.
@@ -46,4 +46,4 @@ Fontes lidas:
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/overnight-12m`](../backtests/overnight-12m/resultado.md): Sharpe bruto 0,03 (mesmo fechamento) / 0,03 (executando no dia seguinte); **líquido -0,60** (2002+), -0,30 (2010+), -0,89 (2022+); com capital de R$ 10 mi: -0,47.
+- [`backtests/overnight-12m`](../backtests/overnight-12m/resultado.md): Sharpe bruto 0,03 (mesmo fechamento) / 0,03 (executando no dia seguinte); **líquido -0,46** (2002+), -0,14 (2010+), -0,77 (2022+); com capital de R$ 10 mi: -0,32.

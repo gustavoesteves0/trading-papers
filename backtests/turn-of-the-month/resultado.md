@@ -11,17 +11,17 @@ Sharpe sobre o excesso de CDI.
 |---|---|---|---|---|
 | Buy-and-hold BOVA11 | 8,2% | 24,1% | 0,05 | -49,7% |
 | TOM bruto (CDI fora) | 13,9% | 10,3% | 0,39 | -13,6% |
-| **TOM líquido** | 12,0% | 10,3% | 0,23 | -15,2% |
+| **TOM líquido** | 12,4% | 10,3% | 0,26 | -14,9% |
 | CDI | 10,0% | 0,2% | n/d | 0,0% |
 
 Por período (TOM líquido, excesso sobre CDI):
 
 | Período | Excesso a.a. | Sharpe |
 |---|---|---|
-| 2008-2009 | 26,0% | 1,78 |
-| 2010-2015 | 2,2% | 0,21 |
-| 2016-2019 | 2,0% | 0,20 |
-| 2020-2021 | 0,9% | 0,08 |
-| 2022-2026 | -1,3% | -0,15 |
+| 2008-2009 | 26,4% | 1,80 |
+| 2010-2015 | 2,5% | 0,24 |
+| 2016-2019 | 2,4% | 0,23 |
+| 2020-2021 | 1,3% | 0,11 |
+| 2022-2026 | -1,0% | -0,11 |
 
 Observação: o BOVA11 cotado no COTAHIST não inclui proventos (o ETF reinveste, então o impacto é pequeno).

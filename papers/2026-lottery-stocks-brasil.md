@@ -27,16 +27,16 @@ Sinal LSCORE (Kumar, 2009): 1 ponto para preço abaixo da mediana mensal, 1 para
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: não aplicável (Sharpe não reportado)
 - Ajuste extra por custos Brasil (se houver) e motivo: Não aplicável (sem Sharpe). Custos e aluguel na perna vendida devem consumir boa parte do alfa; o paper parece ter tabela de alfa líquido, mas não confirmei no texto lido.
-- Sharpe final usado no score: -1,77 (backtest B3 líquido, menor que o do paper com haircut)
+- Sharpe final usado no score: -1,65 (backtest B3 líquido, menor que o do paper com haircut)
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | Ações B3 direto. |
 | Replicabilidade | 3 | Dados públicos e regra simples, mas short de ações-loteria pouco viável. |
-| Lucratividade esperada | 0 | Sharpe final -1,77 (backtest B3 líquido; negativo: nota 0). |
+| Lucratividade esperada | 0 | Sharpe final -1,65 (backtest B3 líquido; negativo: nota 0). |
 | Robustez | 1 | Universo sem viés de sobrevivência, subperíodos consistentes; sem OOS. Não se sustentou no backtest da B3. |
-| Custos e capacidade | 1 | Small caps ilíquidas, aluguel caro ou indisponível. Custo + aluguel medidos na B3: 60,63% a.a. |
+| Custos e capacidade | 1 | Small caps ilíquidas, aluguel caro ou indisponível. Custo + aluguel medidos na B3: 57,27% a.a. |
 
 Score = 25×5/5 + 25×3/5 + 20×0/5 + 15×1/5 + 15×1/5 = **46**
 
@@ -45,4 +45,4 @@ O alfa vem da perna vendida em ações pequenas e ilíquidas. Mais útil como fi
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/loteria-lscore`](../backtests/loteria-lscore/resultado.md): Sharpe bruto 0,34 (mesmo fechamento) / 0,32 (dia seguinte); **líquido -1,77** (2002+), -1,86 (2010+), -0,53 (2022+); capital R$ 10 mi: -1,33.
+- [`backtests/loteria-lscore`](../backtests/loteria-lscore/resultado.md): Sharpe bruto 0,34 (mesmo fechamento) / 0,32 (dia seguinte); **líquido -1,65** (2002+), -1,70 (2010+), -0,38 (2022+); capital R$ 10 mi: -1,21.

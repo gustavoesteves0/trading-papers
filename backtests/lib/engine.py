@@ -8,21 +8,27 @@ Convenções
   (é um retorno em excesso). Long-only: retorno total; o Sharpe usa o excesso sobre o CDI.
 
 Custos (por lado, sobre o valor negociado)
-- taxas: emolumentos + liquidação B3 + corretagem institucional = CUSTO_TAXAS (5 bps)
+- taxas: tarifas B3 (negociação no leilão + CCP + TTA = 2,575 bps) + corretagem 1 bp = 3,575 bps
 - meio-spread: (oferta de venda - oferta de compra) / (2 * mid) no fechamento do dia, do COTAHIST;
   sem cotação válida usa a mediana do papel; piso de 2 bps
 - impacto: Y * vol_diária * sqrt(valor negociado / volume médio diário), modelo da raiz quadrada, Y = 0.5,
   com capital C (padrão R$ 50 mi por ponta em valores de hoje). O capital é escalado pelo tamanho do mercado em
   cada data (soma do volume médio dos 100 papéis mais líquidos relativa ao último ano), para não punir 2002 com
   um fundo do tamanho de 2026.
-- aluguel na ponta vendida, ao ano, por faixa de liquidez (posição no ranking de volume médio de 63 dias):
-  top 50 = 1%, 51-100 = 3%, 101-200 = 6%, acima de 200 = 12%
+- aluguel: a ponta vendida paga taxa x nocional; a ponta comprada é doada e recebe taxa x nocional (doar=True).
+  Sem custo de transação do aluguel e sem recall. Taxa por faixa de liquidez (ranking de volume médio de 63 dias):
+  top 50 = 1%, 51-100 = 3%, 101-200 = 6%, acima de 200 = 12% a.a. (provisório: falta histórico por papel)
 Impostos não são considerados.
 """
 import numpy as np
 import pandas as pd
 
-CUSTO_TAXAS = 0.0005
+# Tarifas B3 para ações à vista, operação normal (não day trade), investidor com ADTV mensal > R$ 3 mi,
+# executando no leilão de fechamento (tabela da B3, consultada em dez/2026): negociação 0,007% (leilão)
+# + CCP 0,01615% + TTA 0,0026% = 0,02575%. Corretagem: 1 bp. Total por lado: 3,575 bps.
+TARIFA_B3 = 0.00007 + 0.0001615 + 0.000026
+CORRETAGEM = 0.0001
+CUSTO_TAXAS = TARIFA_B3 + CORRETAGEM
 PISO_SPREAD = 0.0002
 Y_IMPACTO = 0.5
 FAIXAS_ALUGUEL = [(50, 0.01), (100, 0.03), (200, 0.06), (10**9, 0.12)]
@@ -80,7 +86,7 @@ def taxa_aluguel(rank):
     return out
 
 
-def rodar(P, alvo, lag=1, capital=50e6, mult_custo=1.0, mult_aluguel=1.0, long_only=False):
+def rodar(P, alvo, lag=1, capital=50e6, mult_custo=1.0, mult_aluguel=1.0, long_only=False, doar=True):
     """alvo: DataFrame de pesos-alvo (linhas só nas datas de sinal). Retorna DataFrame diário com
     bruto, custo, aluguel, liquido, giro."""
     alvo = alvo.reindex(columns=P.close.columns).fillna(0.0)
@@ -104,7 +110,12 @@ def rodar(P, alvo, lag=1, capital=50e6, mult_custo=1.0, mult_aluguel=1.0, long_o
         if w.any():
             w = w * (1 + r) / (1 + bruto) if not long_only else w * (1 + r) / (1 + bruto)
         short = np.minimum(w, 0)
-        alug = float(-(short * taxa_aluguel(RK[i])).sum()) / 252 * mult_aluguel
+        tx = taxa_aluguel(RK[i])
+        # aluguel: a ponta vendida paga a taxa sobre o nocional; a ponta comprada, se doada, recebe a mesma taxa.
+        # Sem custo de transação do aluguel e sem recall (premissa definida pelo Gustavo).
+        alug = float(-(short * tx).sum()) / 252 * mult_aluguel
+        if doar:
+            alug -= float((np.maximum(w, 0) * tx).sum()) / 252 * mult_aluguel
         custo = giro = 0.0
         if i in exec_idx:
             tgt = exec_idx[i]

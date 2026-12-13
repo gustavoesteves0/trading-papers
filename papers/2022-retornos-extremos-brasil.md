@@ -24,17 +24,17 @@ Ações à vista; ponta curta via aluguel ou só filtro em carteira long. Dados:
 - Período e out-of-sample: Não há; tudo in-sample 2001-2018.
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: não aplicável (Sharpe não reportado)
-- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -1,46. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
-- Sharpe final usado no score: -1,46
+- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -1,34. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
+- Sharpe final usado no score: -1,34
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | B3 direto |
 | Replicabilidade | 5 | só retornos diários |
-| Lucratividade esperada | 0 | Sharpe final -1,46 (negativo no backtest: nota 0). |
-| Robustez | 1 | só MIN com alfa significativo; t-stats com sinais trocados e conflito texto x tabela Backtest B3: Sharpe líquido -1,46. |
-| Custos e capacidade | 1 | giro mensal moderado Custo + aluguel medidos na B3: 27,86% a.a. |
+| Lucratividade esperada | 0 | Sharpe final -1,34 (negativo no backtest: nota 0). |
+| Robustez | 1 | só MIN com alfa significativo; t-stats com sinais trocados e conflito texto x tabela Backtest B3: Sharpe líquido -1,34. |
+| Custos e capacidade | 1 | giro mensal moderado Custo + aluguel medidos na B3: 25,00% a.a. |
 
 Score = 25×5/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×1/5 = **56**
 
@@ -46,5 +46,5 @@ Fontes lidas:
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/min-retorno-extremo`](../backtests/min-retorno-extremo/resultado.md): Sharpe bruto -0,30 (mesmo fechamento) / -0,30 (executando no dia seguinte); **líquido -1,46** (2002+), -1,08 (2010+), -1,16 (2022+); com capital de R$ 10 mi: -1,21.
-- [`backtests/max-retorno-extremo`](../backtests/max-retorno-extremo/resultado.md): Sharpe bruto 0,09 (mesmo fechamento) / 0,04 (executando no dia seguinte); **líquido -1,02** (2002+), -0,47 (2010+), 0,09 (2022+); com capital de R$ 10 mi: -0,77.
+- [`backtests/min-retorno-extremo`](../backtests/min-retorno-extremo/resultado.md): Sharpe bruto -0,30 (mesmo fechamento) / -0,30 (executando no dia seguinte); **líquido -1,34** (2002+), -0,95 (2010+), -1,05 (2022+); com capital de R$ 10 mi: -1,08.
+- [`backtests/max-retorno-extremo`](../backtests/max-retorno-extremo/resultado.md): Sharpe bruto 0,09 (mesmo fechamento) / 0,04 (executando no dia seguinte); **líquido -0,91** (2002+), -0,36 (2010+), 0,16 (2022+); com capital de R$ 10 mi: -0,66.

@@ -24,17 +24,17 @@ Ações à vista com aluguel na ponta vendida; alternativa: só a ponta comprada
 - Período e out-of-sample: Sem OOS de retorno da estratégia (só OOS qualitativo da previsão via EMBI+). Amostra 2000-2019.
 - Haircut aplicado: 50% (padrão; ver `RUBRIC.md`)
 - Sharpe após haircut: 0,47
-- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -6,57. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
-- Sharpe final usado no score: -6,57
+- Ajuste extra por custos Brasil (se houver) e motivo: Substituído pelo backtest na B3 com todos os custos (ver abaixo): Sharpe líquido -6,31. O score usa o menor entre o Sharpe do paper com haircut e o líquido medido na B3.
+- Sharpe final usado no score: -6,31
 
 ## Notas por critério
 | Critério | Nota (0-5) | Comentário |
 |---|---|---|
 | Foco Brasil / equities | 5 | ações Brasil, reversão diária/semanal com racional de provisão de liquidez |
 | Replicabilidade | 5 | só preços diários; regra explícita |
-| Lucratividade esperada | 0 | Sharpe final -6,57 (negativo no backtest: nota 0). |
-| Robustez | 1 | 20 anos, vários portfólios de robustez (0,22-3,76 dispersos), mas dissertação sem custos/OOS Backtest B3: Sharpe líquido -6,57. |
-| Custos e capacidade | 1 | giro diário, small caps, aluguel; custos podem consumir quase todo o 0,08%/dia Custo + aluguel medidos na B3: 98,75% a.a. |
+| Lucratividade esperada | 0 | Sharpe final -6,31 (negativo no backtest: nota 0). |
+| Robustez | 1 | 20 anos, vários portfólios de robustez (0,22-3,76 dispersos), mas dissertação sem custos/OOS Backtest B3: Sharpe líquido -6,31. |
+| Custos e capacidade | 1 | giro diário, small caps, aluguel; custos podem consumir quase todo o 0,08%/dia Custo + aluguel medidos na B3: 95,62% a.a. |
 
 Score = 25×5/5 + 25×5/5 + 20×0/5 + 15×1/5 + 15×1/5 = **56**
 
@@ -46,4 +46,4 @@ Fontes lidas:
 
 ## Backtest
 Status: replicado com dados públicos (COTAHIST + Yahoo + BCB)
-- [`backtests/reversao-diaria-liquidez`](../backtests/reversao-diaria-liquidez/resultado.md): Sharpe bruto 0,59 (mesmo fechamento) / 1,10 (executando no dia seguinte); **líquido -6,57** (2002+), -4,27 (2010+), -3,61 (2022+); com capital de R$ 10 mi: -5,19.
+- [`backtests/reversao-diaria-liquidez`](../backtests/reversao-diaria-liquidez/resultado.md): Sharpe bruto 0,59 (mesmo fechamento) / 1,10 (executando no dia seguinte); **líquido -6,31** (2002+), -3,97 (2010+), -3,34 (2022+); com capital de R$ 10 mi: -4,92.

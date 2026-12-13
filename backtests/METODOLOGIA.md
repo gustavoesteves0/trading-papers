@@ -35,13 +35,13 @@ Código: `backtests/lib/` (`cotahist.py` lê os dados, `panel.py` monta o painel
 
 | Custo | Como | Valor base |
 |---|---|---|
-| Taxas B3 + corretagem | Por lado, sobre o valor negociado | 5 bps (emolumentos + liquidação ≈ 3 bps, corretagem institucional ≈ 2 bps) |
-| Spread | Meio-spread no fechamento, `(oferta de venda − oferta de compra) / (2 × mid)`, do próprio COTAHIST, por papel e por dia | Mediana no top 100: 41 bps em 2005, 13 bps em 2012, 8 bps em 2019, 10 bps em 2025. Piso de 2 bps |
+| Tarifas B3 + corretagem | Por lado, sobre o valor negociado | **3,575 bps**. Tarifa B3 de operação normal, investidor com ADTV mensal acima de R$ 3 mi, executando no leilão de fechamento: negociação 0,007% + CCP 0,01615% + TTA 0,0026% = 2,575 bps ([tabela da B3](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-acoes-e-fundos-de-investimento/a-vista/), consultada em dez/2026). Corretagem de 1 bp |
+| Spread | Meio-spread no fechamento, `(oferta de venda − oferta de compra) / (2 × mid)`, do próprio COTAHIST, por papel e por dia | Mediana no top 100: 41 bps em 2005, 13 bps em 2012, 8 bps em 2019, 10 bps em 2025. Piso de 2 bps. O spread médio do dia não existe em dado público. O estimador de Abdi e Ranaldo (2017), feito com máxima, mínima e fechamento, dá cerca de 2x mais e quase não varia com a liquidez (22 bps tanto no top 20 quanto no 51-100 em 2025), o que indica viés de volatilidade. Por isso mantive o spread do fechamento |
 | Impacto de mercado | Modelo da raiz quadrada: `0,5 × vol diária × √(valor negociado / volume médio diário)` | Capital base de **R$ 50 mi por ponta em valores de hoje**. Variantes com R$ 10 mi e R$ 200 mi. O capital é escalado pelo tamanho do mercado em cada data (em 2002 a bolsa negociava cerca de 2% do volume de hoje) |
-| Aluguel (ponta vendida) | Taxa anual por faixa de liquidez, cobrada por dia | Top 50: 1% a.a.; 51-100: 3%; 101-200: 6%; acima de 200: 12% |
+| Aluguel | A ponta vendida paga taxa × nocional por dia; a ponta comprada é doada e recebe taxa × nocional. Sem custo de transação do aluguel e sem recall | **Provisório**, por faixa de liquidez: top 50: 1% a.a.; 51-100: 3%; 101-200: 6%; acima de 200: 12%. Variante "sem doar a ponta comprada" mostra o efeito da receita de doação. Falta o histórico de taxa por papel |
 | Impostos | **Não cobrados** | Tratamento de mesa institucional |
 
-Na prática, numa estratégia mensal de quintis no top 100 o custo total sai em torno de **45-60 bps por lado** em 2010-2025. A maior parte é impacto, no tamanho de R$ 50 mi.
+Na prática, numa estratégia mensal de quintis no top 100 (momentum, 2015-2025), o custo sai em torno de **43 bps por lado**: 3,6 bps de tarifas e corretagem, 14 de spread e 26 de impacto, no tamanho de R$ 50 mi.
 
 **Sensibilidade sempre reportada:** custos e aluguel ×2, capital de R$ 10 mi e de R$ 200 mi, universo top 50 e top 200.
 
@@ -56,6 +56,7 @@ Para cada estratégia, na versão líquida base:
 
 1. **Proventos incompletos antes de 2015.** Nos tickers sem eventos no Yahoo (em geral deslistados), o retorno é só de preço e perde o dividendo. Bonificações pequenas, como 10% em ações, passam como queda falsa. Isso afeta principalmente sinais de curto prazo (reversão, gap) e de dividendos. Mitigação: a variante "só tickers cobertos" e a leitura dos resultados de 2015 em diante. A solução definitiva é a base de proventos da B3; para isso é preciso liberar os subdomínios `*.b3.com.br`.
 2. **Retorno de deslistagem.** Quando um papel para de negociar, a posição fica no último preço até o próximo rebalanceamento, sem a perda típica de deslistagem.
-3. **Aluguel por faixa, não por papel.** Não há histórico público de taxa de aluguel por ação no COTAHIST. Papéis "travados", com aluguel de 20-50% a.a., não são capturados. A variante de aluguel ×2 dá uma ideia do efeito.
+3. **Aluguel por faixa, não por papel.** O Boletim Diário da B3 traz taxa de doador e de tomador por papel, mas só dos últimos 21 dias. Os termos de uso do site da B3 proíbem coleta automatizada. Papéis "travados", com aluguel de 20-50% a.a., não são capturados, e a receita de doação assume que toda a ponta comprada é doada à taxa da faixa, o que superestima o carrego. Para um backtest confiável falta o histórico por papel (Bloomberg, B3 licenciado ou registros da mesa).
+6. **Impacto não calibrado.** O coeficiente 0,5 vem da literatura e não foi medido na B3. Calibrar exige execuções reais (TCA da mesa: implementation shortfall contra o preço de chegada, por tamanho relativo ao volume) ou dados intradiários licenciados.
 4. **Execução no fechamento.** Assume que dá para negociar no leilão de fechamento ao preço de fechamento, mais spread e impacto.
 5. **Ibovespa não usado como benchmark.** O índice não está no COTAHIST. O "mercado" dos cenários é a média igual-ponderada do universo.

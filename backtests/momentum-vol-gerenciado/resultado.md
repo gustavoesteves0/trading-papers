@@ -5,7 +5,7 @@ Ficha relacionada: [`papers/2026-momentum-vol-gerenciado.md`](../../papers/2026-
 - Universo padrão: top 100 ações por volume mediano de 63 dias (uma classe por empresa, preço ≥ R$ 1, negociada em ≥ 90% dos dias).
 - Amostra: 2002 até 2026-12-11 (sinal começa a ser calculado em 2001).
 - Giro anual (soma de |Δpeso| sobre o capital): 7,2x
-- Custo de transação médio: 5,2% a.a.; aluguel médio: 1,2% a.a.
+- Custo de transação médio: 5,1% a.a.; aluguel líquido (pago na ponta vendida menos recebido na comprada): 0,1% a.a.
 - Correlação diária com o mercado igual-ponderado: -0,15
 
 ## Resultado
@@ -14,12 +14,13 @@ Ficha relacionada: [`papers/2026-momentum-vol-gerenciado.md`](../../papers/2026-
 |---|---|---|---|---|---|---|---|
 | bruto, mesmo fechamento (como no paper) | 11,1% | 12,6% | 0,90 | 4,45 | -23,0% | -11,3% | 76,0% |
 | bruto, executa no fechamento seguinte | 10,8% | 12,5% | 0,88 | 4,35 | -24,1% | -12,9% | 80,0% |
-| **líquido (base)** | 3,7% | 12,7% | 0,34 | 1,71 | -30,7% | -13,3% | 52,0% |
-| líquido, custos e aluguel x2 | -3,0% | 13,3% | -0,17 | -0,83 | -72,6% | -13,7% | 24,0% |
-| líquido, capital R$ 10 mi por ponta | 5,2% | 12,6% | 0,47 | 2,31 | -26,2% | -13,2% | 52,0% |
-| líquido, capital R$ 200 mi por ponta | 1,4% | 12,9% | 0,17 | 0,84 | -46,0% | -13,4% | 44,0% |
-| líquido, universo top 50 | 3,2% | 11,4% | 0,33 | 1,64 | -26,7% | -9,4% | 52,0% |
-| líquido, universo top 200 | -0,9% | 13,0% | -0,01 | -0,05 | -43,6% | -19,0% | 40,0% |
+| **líquido (base)** | 5,0% | 12,7% | 0,44 | 2,19 | -26,0% | -13,2% | 52,0% |
+| líquido, custos e aluguel x2 | -0,6% | 13,3% | 0,02 | 0,09 | -65,1% | -13,4% | 44,0% |
+| líquido, sem doar a ponta comprada | 3,8% | 12,7% | 0,35 | 1,75 | -30,1% | -13,3% | 52,0% |
+| líquido, capital R$ 10 mi por ponta | 6,5% | 12,6% | 0,56 | 2,79 | -25,5% | -13,1% | 64,0% |
+| líquido, capital R$ 200 mi por ponta | 2,7% | 12,9% | 0,27 | 1,32 | -39,9% | -13,3% | 44,0% |
+| líquido, universo top 50 | 3,8% | 11,4% | 0,38 | 1,89 | -25,8% | -9,3% | 56,0% |
+| líquido, universo top 200 | 1,6% | 12,9% | 0,19 | 0,93 | -30,3% | -18,7% | 44,0% |
 
 Retornos long-short são em excesso (não incluem o CDI do colateral). Sharpe anualizado a partir de retornos diários.
 
@@ -27,18 +28,18 @@ Retornos long-short são em excesso (não incluem o CDI do colateral). Sharpe an
 
 | Tipo | Cenário | Retorno a.a. | Sharpe |
 |---|---|---|---|
-| período | 2001-2007 | -1,6% | -0,15 |
-| período | 2008-2009 | -6,1% | -0,56 |
-| período | 2010-2015 | 10,6% | 0,98 |
-| período | 2016-2019 | 4,2% | 0,36 |
-| período | 2020-2021 | 2,7% | 0,22 |
-| período | 2022-2026 | 9,2% | 0,52 |
-| regime | mercado em alta (mês) | 0,9% | 0,09 |
-| regime | mercado em queda (mês) | 8,7% | 0,80 |
-| regime | vol alta (acima da mediana) | 0,6% | 0,06 |
-| regime | vol baixa | 7,7% | 0,67 |
-| regime | juro alto (CDI acima da mediana) | 0,7% | 0,07 |
-| regime | juro baixo | 7,5% | 0,66 |
+| período | 2001-2007 | -0,0% | -0,00 |
+| período | 2008-2009 | -5,2% | -0,47 |
+| período | 2010-2015 | 12,0% | 1,10 |
+| período | 2016-2019 | 5,5% | 0,48 |
+| período | 2020-2021 | 3,7% | 0,30 |
+| período | 2022-2026 | 10,0% | 0,57 |
+| regime | mercado em alta (mês) | 2,1% | 0,20 |
+| regime | mercado em queda (mês) | 10,0% | 0,91 |
+| regime | vol alta (acima da mediana) | 1,5% | 0,15 |
+| regime | vol baixa | 9,1% | 0,79 |
+| regime | juro alto (CDI acima da mediana) | 1,7% | 0,17 |
+| regime | juro baixo | 8,9% | 0,78 |
 
 Retorno acumulado em %:
 
