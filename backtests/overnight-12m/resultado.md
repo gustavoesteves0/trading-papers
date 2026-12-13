@@ -40,4 +40,10 @@ Retornos long-short são em excesso (não incluem o CDI do colateral). Sharpe an
 | regime | juro alto (CDI acima da mediana) | -20,1% | -0,89 |
 | regime | juro baixo | -1,4% | -0,08 |
 
+Retorno acumulado em %:
+
 ![gráfico](grafico.png)
+
+Log do retorno acumulado:
+
+![gráfico em log](grafico_log.png)

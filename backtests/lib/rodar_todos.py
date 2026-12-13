@@ -119,7 +119,13 @@ Retornos long-short são em excesso (não incluem o CDI do colateral). Sharpe an
 
 {cen_tab}
 
+Retorno acumulado em %:
+
 ![gráfico](grafico.png)
+
+Log do retorno acumulado:
+
+![gráfico em log](grafico_log.png)
 """
     (pasta / "resultado.md").write_text(md)
     m = E.metricas(base["liquido"].loc["2002":])

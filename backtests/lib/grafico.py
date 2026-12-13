@@ -1,10 +1,11 @@
-"""Gráfico de retorno acumulado em % (composto) a partir do serie_diaria.csv de cada backtest."""
+"""Gráficos de retorno acumulado (em % e em log) a partir do serie_diaria.csv de cada backtest."""
 import sys
 from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 from matplotlib.ticker import PercentFormatter
 
@@ -15,19 +16,29 @@ SERIES = [("bruto_lag0", "bruto, mesmo fechamento (como no paper)", ":"),
 
 
 def plotar(df, titulo, destino):
-    fig, ax = plt.subplots(figsize=(9, 4.5))
-    for col, nome, ls in SERIES:
-        if col in df:
-            acum = ((1 + df[col].fillna(0)).cumprod() - 1) * 100
-            ax.plot(acum, ls, label=f"{nome}: {acum.iloc[-1]:+.0f}%".replace(".", ","))
-    ax.axhline(0, color="grey", lw=0.5)
-    ax.yaxis.set_major_formatter(PercentFormatter(decimals=0))
-    ax.set_title(titulo)
-    ax.set_ylabel("retorno acumulado (composto)")
-    ax.legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(destino, dpi=110)
-    plt.close(fig)
+    """Gera dois gráficos: destino (retorno acumulado em %) e destino com sufixo _log (log do retorno acumulado)."""
+    destino = Path(destino)
+    for escala in ("pct", "log"):
+        fig, ax = plt.subplots(figsize=(9, 4.5))
+        for col, nome, ls in SERIES:
+            if col not in df:
+                continue
+            fator = (1 + df[col].fillna(0)).cumprod()
+            total = f"{(fator.iloc[-1] - 1) * 100:+.0f}%".replace(".", ",")
+            y = (fator - 1) * 100 if escala == "pct" else np.log(fator)
+            ax.plot(y, ls, label=f"{nome}: {total}")
+        ax.axhline(0, color="grey", lw=0.5)
+        if escala == "pct":
+            ax.yaxis.set_major_formatter(PercentFormatter(decimals=0))
+            ax.set_ylabel("retorno acumulado (composto)")
+        else:
+            ax.set_ylabel("log do retorno acumulado")
+        ax.set_title(titulo)
+        ax.legend(fontsize=8)
+        fig.tight_layout()
+        out = destino if escala == "pct" else destino.with_name(destino.stem + "_log" + destino.suffix)
+        fig.savefig(out, dpi=110)
+        plt.close(fig)
 
 
 if __name__ == "__main__":
