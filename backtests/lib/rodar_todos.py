@@ -11,6 +11,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 import engine as E
 import estrategias as S
+import grafico as G
 
 RAIZ = Path(__file__).resolve().parents[1]
 
@@ -91,20 +92,12 @@ def rodar_uma(P, slug, f, n, desc, ficha, mkt, alvo=None):
     cen_tab = "| Tipo | Cenário | Retorno a.a. | Sharpe |\n|---|---|---|---|\n" + "\n".join(
         f"| {r.tipo} | {r.cenário} | {fmt(r.ret_aa)} | {fmt(r.sharpe, False)} |" for r in cen.itertuples())
 
-    fig, ax = plt.subplots(figsize=(9, 4.5))
-    for nome, col, ls in [("bruto, mesmo fechamento (como no paper)", "bruto", ":"),
-                          ("bruto, executa no fechamento seguinte", "bruto", "--"),
-                          ("**líquido (base)**", "liquido", "-"),
-                          ("líquido, custos e aluguel x2", "liquido", "-.")]:
-        x = res[nome][col].loc["2002":]
-        ax.plot(np.log((1 + x).cumprod()), ls, label=nome.replace("**", ""))
-    ax.axhline(0, color="grey", lw=0.5)
-    ax.set_title(desc); ax.set_ylabel("log do retorno acumulado"); ax.legend(fontsize=8)
-    fig.tight_layout(); fig.savefig(pasta / "grafico.png", dpi=110); plt.close(fig)
 
     pd.DataFrame({"bruto_lag0": res[VARIANTES[0][0]]["bruto"], "bruto_lag1": res[VARIANTES[1][0]]["bruto"],
-                  "liquido": base["liquido"], "custo": base["custo"], "aluguel": base["aluguel"], "giro": base["giro"]}
+                  "liquido": base["liquido"], "custo": base["custo"], "aluguel": base["aluguel"], "giro": base["giro"],
+                  "liquido_x2": res["líquido, custos e aluguel x2"]["liquido"]}
                  ).loc["2002":].to_csv(pasta / "serie_diaria.csv", float_format="%.6g")
+    G.plotar(pd.read_csv(pasta / "serie_diaria.csv", index_col=0, parse_dates=True), desc, pasta / "grafico.png")
 
     md = f"""# Backtest: {desc}
 
